@@ -1,0 +1,6 @@
+mysql-connector-python
+pillow
+reportlab
+twilio
+tkcalendar
+python-dateutil
